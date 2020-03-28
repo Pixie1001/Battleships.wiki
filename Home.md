@@ -1,1 +1,12 @@
-Welcome to the Battleships wiki!
+# Battleship
+
+## What is battleship?
+Battleship is a fun family friendly game about deduction and naval warfare, with simple [[gameplay mechanics]] and a wide variety of [[ships]] that provide a plethora of [[strategic]] options with which to do battle with - all brought to the trendy confines of your laptop and/or desktop device!!! The future really **is** now!
+
+## What will the game include?
+Our game will be a truly immersive experience, using a range of [[assets]], both visual and auditory, to really bring the thrilling game of battleship to life!!!
+
+For more details, please see our [[screen design mockups]].
+
+## Our inspirations
+Recreating the classic family friendly game of battleship in which we all know and love in a interactive digital medium is such a novel and unique idea. You might be wondering how we came up with this zany and super original idea! The secret is that all design is iterative. Checkout some of our favourite [[inspirations]] to learn more about of process and the exciting family friendly direction of our project!
