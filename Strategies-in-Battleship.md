@@ -6,11 +6,13 @@ Pattern searching is the most optimal method of finding an opponent's ship in th
 So as not to be predictable it is typically recommended that players should attack points within the pattern at random on any given turn, instead of following a procedural order, such as working their way down the board from the top right, so as to make it more difficult for their opponent to hide their ships.
 
 ![Example of a pattern designed to search out a 2-wide ship](https://user-images.githubusercontent.com/45550419/77851437-ea173500-7224-11ea-8631-7ae8fb2f0fe3.PNG)
+
 _Example of a pattern designed to find even the most illusive 2-long ship piece_
 
 Once a player has found the 2-long ship, this pattern can be expanded out to have a wider and wider gape between the diagonal stripes. The space between your stripes should be equal to the shortest remaining enemy ship, minus 1.
 
 ![Example of pattern used for finding ships of length 4 or longer](https://user-images.githubusercontent.com/45550419/77851443-ee435280-7224-11ea-80d5-639e85f6c317.PNG)
+
 _Example of what your pattern might look like after destroying all of your opponent's ships apart from the 4 and 5-long pieces_
 
 This pattern will ensure that you hit all available positions that an opponent's ship might be hiding in, without firing into a position that could be more efficiently verified.
