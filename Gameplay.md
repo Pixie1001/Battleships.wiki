@@ -24,6 +24,6 @@ Rule 2: The player can place the ships horizontally or vertically anywhere withi
 Rule 3: The player should target 1 enemy box in the grid.
 Rule 4: If the player hits the ship he gets chances to hit the ship but if the player misses the hit the opponent player has to select the player’s box to hit the ship. If it’s an AI it automatically selects the box to hit.
 
-## Result: 
+## <a id="result"></a>Result: 
 
 The first player who manages to destroy the entire fleet wins the game.
