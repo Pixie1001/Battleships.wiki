@@ -1,7 +1,7 @@
 ## The Grid:
 Unlike the physical version which has 4 grids, 2 for each player, This game contains 2 grids, one for the player and another for the AI or 2nd player(online multiplayer). This grid is typically square with 10 rows and columns with the individual squares identifying numbers and alphabets. On the player’s grid, the player arranges his ship and clicks the enemy grid to target his fleet.
 
-## <a id="ships" /a>Class of ship:
+## <a id="ships"></a>Class of ship:
 
 There are 5 Classes of ships and each has its weak points.
 
