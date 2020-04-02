@@ -28,15 +28,4 @@ In this game, it has 3 weak points to destroy
 #### Patrol Boat:
 The patrol boat is a defense boat used for coastal duties by the navy. Unlike other ships, this boat only has 2 weak points and also very hard to find because it’s small.
 
-### Rules:
-Rule 1: Each player will have 5 ships and one grid.
-
-Rule 2: The player can place the ships horizontally or vertically anywhere within the grid that he is provided.
-
-Rule 3: The player should target 1 enemy box in the grid.
-
-Rule 4: If the player hits the ship he gets chances to hit the ship but if the player misses the hit the opponent player has to select the player’s box to hit the ship. If it’s an AI it automatically selects the box to hit.
-
-### Result: 
-The first player who manages to destroy the entire fleet wins the game.
 
