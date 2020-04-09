@@ -11,3 +11,8 @@ An in-depth look at how the game serves to emulate a real world naval conflict c
 Our game will be a truly immersive experience using a range of [[assets]], both visual and auditory, to really bring the thrilling game of battleship to life both locally and online!!!
 
 For more details, please see our page on the [[user interface]].
+
+## Development Notes
+* [[Functional Issues]]
+* [[Bug List]]
+* [[Conversion Method]]
