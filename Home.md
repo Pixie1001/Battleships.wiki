@@ -13,7 +13,7 @@ Our game will be a truly immersive experience using a range of [[assets]], both 
 For more details, please see our page on the [[user interface]].
 
 ## Development Notes
-* [[Missing/Redundant Files]]
+* [[Missing/Redundant Files|Missing and Redundant Files]]
 * [[Functional Issues]]
 * [[Bug List]]
 * [[Conversion Method]]
