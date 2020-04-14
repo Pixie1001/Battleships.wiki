@@ -1,6 +1,7 @@
  #  Save and Audio
  • Save it would be nice if you could save the current status of the game so you could come back to it later if you wanted to. Like when you start the game it should just ask you if you would like to resume your last game.
- • And add a option to turn off or on the game sound and music in the background.
+ 
+• And add a option to turn off or on the game sound and music in the background.
  #  Restart
   • At the end of the game when it shows the “winner” or “Lose” there should be an option for you to restart the game with the same setting as the last game 
 #  Multiplayer 
