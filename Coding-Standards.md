@@ -4,7 +4,9 @@ a set of rules and guidelines for the formatting of source code.
  For this project, the coding standards include naming conventions, internal documentation (comments) and Formatting.
 
 
-## Comments: it is a piece of text that to be added so that the program will be easy to understand.
+## Comments: 
+
+it is a piece of text that to be added so that the program will be easy to understand.
 •	If the comments are written in a single line then it should begin and end in delimiter (//…. //)
 •	If the comments are written in multiple lines it should begin and end in this delimiter (/*…*/)
 
@@ -17,7 +19,9 @@ More than single line delimiter:
 
 Inside the delimiter, the comments should begin with uppercase letters and end with a full stop.
 
-## Naming conventions: it is used for writing and editing code by following the rules
+## Naming conventions: 
+
+it is used for writing and editing code by following the rules
 	Examples:  Class and method
 	
 public class Shape
@@ -35,7 +39,7 @@ public float X
               			  _x = value;
            			 }
  }
-}}
+
 	Examples:
 
 	Variable<string> var1 = new Variable<string>() 
