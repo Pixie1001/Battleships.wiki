@@ -81,6 +81,6 @@ for (i=1;i<j;i++)
 
 {
 
-file[a] = file[t]
+file[a] = file[t];
 
 }
