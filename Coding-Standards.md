@@ -2,12 +2,15 @@
 a set of rules and guidelines for the formatting of source code.
 
  For this project, the coding standards include naming conventions, internal documentation (comments) and Formatting.
-
+For more help please click this link.
+https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/coding-conventions
 
 ## Comments: 
 
 it is a piece of text that to be added so that the program will be easy to understand.
+
 •	If the comments are written in a single line then it should begin and end in delimiter (//…. //)
+
 •	If the comments are written in multiple lines it should begin and end in this delimiter (/*…*/)
 
 **Example:**
