@@ -33,30 +33,30 @@ separate different objects with a single empty line and insert your code properl
 
 Example:
 
-public class Shape
+     public class Shape
 
      {
 
-     private float _x = 0;
+       private float _x = 0;
        
-     public float X
-     {
-
-       get
-
+       public float X
        {
 
-         return _x;
+          get
 
-       }
+          {
 
-       set
+            return _x;
 
-       {
+          }
 
-         _x = value;
+          set
 
-       }
+          {
+
+            _x = value;
+
+          }
 
      }
 
