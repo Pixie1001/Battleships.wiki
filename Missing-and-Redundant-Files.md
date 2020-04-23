@@ -5,5 +5,3 @@ Find below a list of files that will need to be added to the project.
 
 ## Redundant Files
 Find below a list of redundant resource of .vb files found in the project.
-* GameController, line 253: Duplicate entry in Case statement.
-* 
