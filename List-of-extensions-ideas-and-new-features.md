@@ -10,4 +10,6 @@
   • Be able to customize your own ships for example be able to change the colour or look of the ship without being able to change the lives of the ships or otherwise the game would be unfair.
 # Pause or Quite
   • There should also be an option for you to pause or mute the sounds that you do not like in the game.
+# Change ship sizes 
+  * Need to correct the sizes of tugs (1 tile -> 2 tiles) and submarines (2 tiles -> 3 tiles).
 
