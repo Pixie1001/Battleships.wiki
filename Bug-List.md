@@ -1,3 +1,7 @@
+# DEFUNCT! Do not use.
+## Use the issue tracker for new bugs. The issues below have been moved already; this document is kept only for posterity.
+***
+
 Below is a list of bugs found in the prototype's codebase alongside the team's recommended action.
 
 ### ERROR 1
